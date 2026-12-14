@@ -86,7 +86,7 @@ services:
       - SETGID
       - SETUID
     pids_limit: 256
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: orchestrator-postgres
     logging: *default-logging
     restart: unless-stopped
