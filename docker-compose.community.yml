@@ -86,7 +86,7 @@ services:
       - SETGID
       - SETUID
     pids_limit: 256
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     container_name: orchestrator-postgres
     logging: *default-logging
     restart: unless-stopped
@@ -411,7 +411,7 @@ services:
       - NET_BIND_SERVICE
     read_only: true
     pids_limit: 128
-    image: traefik:v3.7
+    image: traefik:v3.8
     container_name: orchestrator-proxy
     logging: *default-logging
     restart: unless-stopped
@@ -484,7 +484,7 @@ services:
       - NET_BIND_SERVICE
     read_only: true
     pids_limit: 128
-    image: traefik:v3.7
+    image: traefik:v3.8
     container_name: orchestrator-proxy
     logging: *default-logging
     restart: unless-stopped
